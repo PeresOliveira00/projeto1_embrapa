@@ -1,12 +1,4 @@
 export const amostras = [
-    {id: 1, produtor: "teste", umidade: "teste", qualidade: "teste"},
-    {id: 2, produtor: "teste", umidade: "teste", qualidade: "teste"},
-    {id: 3, produtor: "teste", umidade: "teste", qualidade: "teste"},
-    {id: 4, produtor: "teste", umidade: "teste", qualidade: "teste"},
-    {id: 5, produtor: "teste", umidade: "teste", qualidade: "teste"},
-    {id: 6, produtor: "teste", umidade: "teste", qualidade: "teste"},
-    {id: 7, produtor: "teste", umidade: "teste", qualidade: "teste"},
-    {id: 8, produtor: "teste", umidade: "teste", qualidade: "teste"},
-    {id: 9, produtor: "teste", umidade: "teste", qualidade: "teste"},
-    {id: 10, produtor: "teste", umidade: "teste", qualidade: "teste"}
+    {id: 1, produtor: "Fazenda A", umidade: 13.5, impureza: 1.2, ardidos: 2.1},
+    {id: 2, produtor: "Fazenda B", umidade: 15.2, impureza: 3.0, ardidos: 4.0}
 ];
