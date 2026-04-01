@@ -1,7 +1,7 @@
 <template>
-  <ul>
+ <ul>
     <li v-for="item in list" v-bind:key = "item.id">
-       {{ item.id }} : {{ item.produtor }} - {{ item.umidade }} - {{ item.qualidade }} 
+       {{ item.id }} : {{ item.produtor }} - {{ item.umidade }} - {{ item.impureza }} - {{ item.ardidos }} 
     </li>
   </ul>
     <div>

@@ -6,4 +6,4 @@ export function calculo(i) {
     } else {
         return "Ruim"
     }
-}
+} 
