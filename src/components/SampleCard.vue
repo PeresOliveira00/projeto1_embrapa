@@ -7,7 +7,7 @@
   <ul class="list-group list-group-flush">
     <li class="list-group-item"><strong>Umidade: </strong>{{ card.umidade }}</li>
     <li class="list-group-item"><strong>Qualidade: </strong>{{ calculo(card.umidade) }}</li>
-    <a href="#" class="btn btn-primary" @click="addToAnalysis(card)">Botão</a>
+    <a href="#" class="btn btn-primary" @click="addToAnalysis(card)">Adicionar</a>
   </ul>
 </div>
 </template>

@@ -2,11 +2,12 @@
 <div>
   <ul class="list-group list-group-flush" >
   <div v-for = "(item, index) in listaAmostras" v-bind:key = "item.id">  
-  <h5>ID: {{ item.id }}</h5> 
-    <li class="list-group-item"><strong>Produtor: </strong>{{ item.produtor }} <button type="button" class="btn btn-danger" @click="removerItem(index)">Remover</button></li>
-    <li class="list-group-item"><strong>Umidade: </strong>{{ item.umidade }} <button type="button" class="btn btn-danger">Remover</button></li>
-    <li class="list-group-item"><strong>Impurezas: </strong>{{ item.impureza }} <button type="button" class="btn btn-danger">Remover</button></li>
-    <li class="list-group-item"><strong>Ardidos: </strong>{{ item.ardidos }} <button type="button" class="btn btn-danger">Remover</button></li>
+  <h5>ID: {{ item.id }}</h5>
+    <li class="list-group-item"><strong>Produtor: </strong>{{ item.produtor }}</li>
+    <li class="list-group-item"><strong>Umidade: </strong>{{ item.umidade }} </li>
+    <li class="list-group-item"><strong>Impurezas: </strong>{{ item.impureza }} </li>
+    <li class="list-group-item"><strong>Ardidos: </strong>{{ item.ardidos }} </li>
+    <button type="button" class="btn btn-danger" @click="removerItem(index)">Remover</button>
    </div>
 </ul>
 </div>
@@ -19,9 +20,13 @@ export default {
     name: 'RemoveList',
 
     data(){
-        return{
-            listaAmostras: store.Array
-        }
+        return{}
+    },
+    
+    computed: {
+       listaAmostras() {
+        return store.Array
+       },
     },
 
     methods: {

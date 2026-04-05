@@ -1,5 +1,5 @@
 <template>
-<div>
+<div class="amostras_css">
  <ul v-for="item in list" v-bind:key = "item.id">
        <h5>ID: {{ item.id }}</h5>
        <li><strong>Produtor: </strong> {{ item.produtor }}</li>
