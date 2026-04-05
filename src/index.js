@@ -1,3 +1,5 @@
 import vue from "vue"
 
-export const store = vue.observable({Array: []})
+const search = JSON.parse(localStorage.getItem('amostras_item')) || [];
+
+export const store = vue.observable({Array: search})

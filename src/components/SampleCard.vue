@@ -7,12 +7,14 @@
   <ul class="list-group list-group-flush">
     <li class="list-group-item"><strong>Umidade: </strong>{{ card.umidade }}</li>
     <li class="list-group-item"><strong>Qualidade: </strong>{{ calculo(card.umidade) }}</li>
+    <a href="#" class="btn btn-primary" @click="addToAnalysis(card)">Botão</a>
   </ul>
 </div>
 </template>
 
 <script>
 import {calculo} from '../qualityRules'
+import {store} from '../index'
 
 export default {
     name: 'SampleCard',
@@ -22,7 +24,11 @@ export default {
     },
 
     methods: {
-      calculo: calculo
+      calculo: calculo,      
+      addToAnalysis(itemAdd) {
+        store.Array.push(itemAdd)
+        localStorage.setItem('amostras_item', JSON.stringify(store.Array))
+      }
     }
 
 }
