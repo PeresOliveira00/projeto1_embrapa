@@ -1,7 +1,7 @@
 <template>
   <div>
-    <input type="number" v-model="store.minimo">
-    <input type="number" v-model="store.maximo">
+    <input type="number" v-model.number="store.minimo">
+    <input type="number" v-model.number="store.maximo">
   </div>
 </template>
 
@@ -15,15 +15,7 @@ export default {
     return{
       store: store
     }
-  },
-
-  methods: {
-    max_min() {
-      store.minimo(),
-      store.maximo()
-    }
   }
-
 }
 </script>
 

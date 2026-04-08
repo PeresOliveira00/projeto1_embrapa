@@ -10,6 +10,8 @@
     <SampleCard v-for="item in listaFiltrada" v-bind:key = "item.id" :card="item"/>
     <FiltroUmidade />
     <FiltroProdutor />
+    <FiltroOrdem />
+    <FiltroResete />
     </div>
 </template>
 <script>
@@ -18,29 +20,41 @@ import {store} from '../index.js'
 import SampleCard from './SampleCard.vue'
 import FiltroUmidade from './FiltroUmidade.vue'
 import FiltroProdutor from './FiltroProdutor.vue'
-
+import FiltroOrdem from './FiltroOrdem.vue'
+import FiltroResete from './FiltroResete.vue'
 
 export default {
     name: 'SamplesList',
 
     data() {
         return{
-            list: amostras,
+            store: store
         }
     },
 
     computed: {
         listaFiltrada(){
-            return amostras.filter((item) => {
-                return item.umidade >= store.minimo && item.umidade <= store.maximo && item.produtor.toLowerCase().includes(store.buscaNome.toLowerCase())
+            const lista = amostras.filter((item) => {
+                return item.umidade >= this.store.minimo && item.umidade <= this.store.maximo && 
+                item.produtor.toLowerCase().includes(this.store.buscaNome.toLowerCase())
+            })
+            return lista.sort((a, b) => {
+                if (this.store.ordem === 'crescente') {
+                   return a.umidade - b.umidade
+                }else {
+                    return b.umidade - a.umidade
+                }
             })
         }
+
     },
 
     components: {
         SampleCard,
         FiltroUmidade,
-        FiltroProdutor
+        FiltroProdutor,
+        FiltroOrdem,
+        FiltroResete
     }
 
 }
