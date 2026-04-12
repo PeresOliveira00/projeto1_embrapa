@@ -1,8 +1,11 @@
 <template>
-  <select v-model="store.ordem">
-    <option value="crescente">Crescente</option>
-    <option value="decrescente">Decrescente</option>
-  </select>
+  <div class="ordem">
+    <p>Ordem</p>
+    <select v-model="store.ordem">
+      <option value="crescente">Crescente</option>
+      <option value="decrescente">Decrescente</option>
+    </select>
+  </div>
 </template>
 
 <script>
@@ -29,5 +32,9 @@ export default {
 </script>
 
 <style>
+.ordem {
+  display: flex;
+  gap: 5px;
+}
 
 </style>

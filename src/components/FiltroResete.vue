@@ -1,5 +1,5 @@
 <template>
-  <button @click="resetar">Resetar</button>
+<input class="btn btn-primary" type="reset"  @click="resetar" value="Resetar">
 </template>
 
 <script>

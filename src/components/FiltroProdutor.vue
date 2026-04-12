@@ -1,5 +1,6 @@
 <template>
-  <div>
+  <div class="produtor">
+    <label for="produtor_filtro">Produtor</label>
     <input type="text" v-model="store.buscaNome">
   </div>
 </template>
@@ -26,5 +27,9 @@ export default {
 </script>
 
 <style>
+.produtor{
+    display: flex;
+    gap: 5px;
+}
 
 </style>

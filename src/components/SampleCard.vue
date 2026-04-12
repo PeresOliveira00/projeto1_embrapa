@@ -1,15 +1,15 @@
 <template>
-  <div class="card" style="width: 18rem;">
-  <div class="card-body">
-    <h5 class="card-title">{{ card.produtor }}</h5>
-    <p class="card-text">Cálculo de qualidade de amostras.</p>
+    <div class="card col-md-3" style="width: 18rem;">
+    <div class="card-body">
+      <h5 class="card-title">{{ card.produtor }}</h5>
+      <p class="card-text">Cálculo de qualidade de amostras.</p>
+    </div>
+    <ul class="list-group list-group-flush">
+      <li class="list-group-item"><strong>Umidade: </strong>{{ card.umidade }}</li>
+      <li class="list-group-item"><strong>Qualidade: </strong>{{ calculo(card.umidade) }}</li>
+      <a href="#" class="btn btn-primary" @click="addToAnalysis(card)">Adicionar</a>
+    </ul>
   </div>
-  <ul class="list-group list-group-flush">
-    <li class="list-group-item"><strong>Umidade: </strong>{{ card.umidade }}</li>
-    <li class="list-group-item"><strong>Qualidade: </strong>{{ calculo(card.umidade) }}</li>
-    <a href="#" class="btn btn-primary" @click="addToAnalysis(card)">Adicionar</a>
-  </ul>
-</div>
 </template>
 
 <script>
